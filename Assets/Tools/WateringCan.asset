@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f711c5b292845f4c98e76d23154c586, type: 3}
+  m_Name: WateringCan
+  m_EditorClassIdentifier: Assembly-CSharp::ToolData
+  displayName: Watering Can
+  type: 1
+  icon: {fileID: 0}
+  heldPrefab: {fileID: 4477189597348028660, guid: 63dd2d840ce9c8b43aa8976f4eb545ed, type: 3}
+  heldLocalPosition: {x: -0.02, y: 0.03, z: 0.14}
+  heldLocalEulerAngles: {x: 8, y: -24, z: 4}
+  bobMultiplier: 1
+  useAnimationTrigger: Use
