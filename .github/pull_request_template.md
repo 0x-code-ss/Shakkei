@@ -7,7 +7,7 @@ Issue : #<Issue_Number>
 -
 
 ## Verification
-- [ ] Tested in Unity `6000.3.23f1` Play Mode (`Zone1_Courtyard`)
+- [ ] Tested in Unity `6000.7.0f1` Play Mode (`Zone1_Courtyard`)
 - [ ] Zero Console errors or warnings
 - [ ] Only URP-compatible materials/shaders used
 - [ ] Screenshot or short clip attached below

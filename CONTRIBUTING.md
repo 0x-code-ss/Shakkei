@@ -2,10 +2,10 @@
 
 ## Setup
 
-See [INSTALLATION.md](INSTALLATION.md) for full Unity `6000.3.23f1` installation and project setup steps.
+See [INSTALLATION.md](INSTALLATION.md) for full Unity `6000.7.0f1` installation and project setup steps.
 
 1. Fork this repo and clone your fork.
-2. Open the repo root in **Unity `6000.3.23f1`** (do not upgrade the editor version).
+2. Open the repo root in **Unity `6000.7.0f1`** (do not upgrade the editor version).
 3. Create a feature branch from `main`:
    ```bash
    git checkout -b feat/your-issue-name

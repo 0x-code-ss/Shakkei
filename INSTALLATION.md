@@ -6,11 +6,11 @@ Follow these steps to get **Shakkei** running locally in Unity.
 
 - **Git** (Git LFS is not required; all project assets are lightweight low-poly files).
 - **Unity Hub** installed on Windows, macOS, or Linux.
-- **Unity `6000.3.23f1` (Unity 6.3 LTS)** — install this exact version so `ProjectSettings/ProjectVersion.txt` does not change.
+- **Unity `6000.7.0f1` (Unity 6.7 LTS)** — install this exact version so `ProjectSettings/ProjectVersion.txt` does not change.
 - A C# editor such as **VS Code** (with the C# Dev Kit / Unity extension) or **Visual Studio** / **Rider**.
 
-### Installing Unity `6000.3.23f1`
-1. Open **Unity Hub** -> **Installs** -> **Install Editor** -> **Archive** -> **Download Archive** (or install directly from the Unity Download Archive for `6000.3.23f1`).
+### Installing Unity `6000.7.0f1`
+1. Open **Unity Hub** -> **Installs** -> **Install Editor** -> **Archive** -> **Download Archive** (or install directly from the Unity Download Archive for `6000.7.0f1`).
 2. Add your platform build support if needed (default desktop editor modules are enough for development).
 
 ## 2. Fork & Clone
@@ -24,7 +24,7 @@ git remote add upstream https://github.com/opencodeiiita/Shakkei.git
 ## 3. Open in Unity
 
 1. In **Unity Hub**, click **Add -> Add project from disk** and select the cloned `Shakkei` folder.
-2. Confirm the Unity version column shows **`6000.3.23f1`**, then click the project to open it.
+2. Confirm the Unity version column shows **`6000.7.0f1`**, then click the project to open it.
 3. Wait for the initial import (URP, Input System `1.20.0`, and TextMeshPro packages are installed automatically from `Packages/manifest.json`).
 4. Verify the **Console** window has zero red errors.
 

@@ -2,9 +2,9 @@
 
 # 🌸 Shakkei (借景) ⛩️
 
-**A cozy, first-person low-poly Japanese garden care game built in Unity 6.3 LTS (URP) for GeekHaven OpenCode.**
+**A cozy, first-person low-poly Japanese garden care game built in Unity 6.7 LTS (URP) for GeekHaven OpenCode.**
 
-[![Unity](https://img.shields.io/badge/Unity-6000.3.23f1%20(6.3%20LTS)-000000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/releases/editor/archive)
+[![Unity](https://img.shields.io/badge/Unity-6000.7.0f1%20(6.3%20LTS)-000000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/releases/editor/archive)
 [![Render Pipeline](https://img.shields.io/badge/URP-3D%20Low--Poly-2E8B57?style=for-the-badge)](https://unity.com/srp/universal-render-pipeline)
 [![Language](https://img.shields.io/badge/C%23-Gameplay%20%26%20Systems-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
 [![OpenCode](https://img.shields.io/badge/GeekHaven-OpenCode%20IIITA-E95420?style=for-the-badge&logo=github&logoColor=white)](https://github.com/opencodeiiita/Shakkei)
@@ -61,11 +61,11 @@ In this game, you step into the shoes of a quiet caretaker tending a handcrafted
 > 📖 For detailed setup instructions, Unity Hub troubleshooting, and Git tips, read **[INSTALLATION.md](INSTALLATION.md)**.
 
 ### Requirements
-- **Unity `6000.3.23f1` (Unity 6.3 LTS)** — install this exact version from the **Archive** tab in Unity Hub so `ProjectVersion.txt` stays unchanged.
+- **Unity `6000.7.0f1` (Unity 6.7 LTS)** — install this exact version from the **Archive** tab in Unity Hub so `ProjectVersion.txt` stays unchanged.
 - Universal Render Pipeline (URP), Input System (`1.20.0`), and TextMeshPro (automatically resolved via `Packages/manifest.json`).
 
 ### Run Locally
-1. **Clone the repository** and open the root folder in Unity Hub using **`6000.3.23f1`**.
+1. **Clone the repository** and open the root folder in Unity Hub using **`6000.7.0f1`**.
    ```bash
    git clone https://github.com/opencodeiiita/Shakkei.git
    ```
@@ -133,14 +133,13 @@ Assets/
 We welcome contributions across **C# Gameplay/Systems** and **Low-Poly 3D Modeling**!
 
 1. 📖 Read **[CONTRIBUTING.md](CONTRIBUTING.md)** and **[INSTALLATION.md](INSTALLATION.md)** before starting.
-2. 💬 Wait for issues to be **announced on Discord** before claiming an `FCFS` issue. `Competitive` issues are open to everyone.
-3. ⚠️ **Mandatory PR Format:** Every Pull Request description **must start on line 1** with:
+2. ⚠️ **Mandatory PR Format:** Every Pull Request description **must start on line 1** with:
    ```text
    Issue : #<Issue_Number>
    ```
    *(PRs missing this exact first line cannot be awarded OpenCode points.)*
-4. 🚫 Avoid editing `.unity` scene files unless your issue explicitly requires it — use the hooks in `Assets/scripts/Future/` or `[RuntimeInitializeOnLoadMethod]`.
-5. 🌟 Check out **[CONTRIBUTORS.md](CONTRIBUTORS.md)** for the full list of garden caretakers!
+3. 🚫 Avoid editing `.unity` scene files unless your issue explicitly requires it — use the hooks in `Assets/scripts/Future/` or `[RuntimeInitializeOnLoadMethod]`.
+4. 🌟 Check out **[CONTRIBUTORS.md](CONTRIBUTORS.md)** for the full list of garden caretakers!
 
 <div align="center">
   <sub>Built with 🌿 for GeekHaven OpenCode — IIIT Allahabad</sub>
