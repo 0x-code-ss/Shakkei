@@ -18,3 +18,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 
 - [Aman Kumar](https://github.com/aman13-oss)
 - [Saurav Kumar Singh](https://github.com/sauravkrsingh19)
+- [Sameer Gera](https://github.com/sameergera-pro)
