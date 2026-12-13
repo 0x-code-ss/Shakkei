@@ -7,3 +7,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Nitish Gautam](https://github.com/nitishgautam48)
 
 - [Saloni Lad](https://github.com/saloniilad)
+- [Shashwat Kushwaha](https://github.com/SHASHWAT2208)
