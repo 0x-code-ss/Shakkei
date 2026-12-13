@@ -29,3 +29,5 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Sameer Gera](https://github.com/sameergera-pro)
 
 - [Mahak Garg](https://github.com/mahak01garg)
+
+- [Vadithya Prashanth](https://github.com/vadithyaprashanth)
