@@ -18,9 +18,12 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 
 - [Aman Kumar](https://github.com/aman13-oss)
 
+- [Adhyayn Ghosh](https://github.com/adhyayanghosh1234-art)
+
 - [Tejasv](https://github.com/tejasv01)
 
 - [Nikhil Gavel](https://github.com/Headhunte-121)
 
 - [Saurav Kumar Singh](https://github.com/sauravkrsingh19)
+
 - [Mahak Garg](https://github.com/mahak01garg)
