@@ -13,3 +13,5 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Aditya Raj](https://github.com/NotAditya01)
 
 - [Pravin](https://github.com/PRAVIN-952006)
+- 
+- [Vansh Dokania](https://github.com/Vansh864)
