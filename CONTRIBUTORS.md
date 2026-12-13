@@ -7,15 +7,25 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Nitish Gautam](https://github.com/nitishgautam48)
 
 - [Saloni Lad](https://github.com/saloniilad)
-- 
+
 - [Shashwat Kushwaha](https://github.com/SHASHWAT2208)
 
 - [Aditya Raj](https://github.com/NotAditya01)
 
 - [Pravin](https://github.com/PRAVIN-952006)
-- 
+
 - [Vansh Dokania](https://github.com/Vansh864)
 
 - [Aman Kumar](https://github.com/aman13-oss)
+
+- [Adhyayn Ghosh](https://github.com/adhyayanghosh1234-art)
+
+- [Tejasv](https://github.com/tejasv01)
+
+- [Nikhil Gavel](https://github.com/Headhunte-121)
+
 - [Saurav Kumar Singh](https://github.com/sauravkrsingh19)
+
 - [Sameer Gera](https://github.com/sameergera-pro)
+
+- [Mahak Garg](https://github.com/mahak01garg)
