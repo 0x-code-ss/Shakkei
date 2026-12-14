@@ -45,6 +45,8 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Sanjai Gopal](https://github.com/Sanjai-Gopal)
  
 - [Rajeev Kumawat](https://github.com/rajeev-k47)
+
+- [Kota Aasrita](https://github.com/Aasritha6)
  
 - [PRASHANT S BISHT](https://github.com/prashant2007-wq)
 
