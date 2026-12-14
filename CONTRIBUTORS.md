@@ -55,3 +55,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [PRASHANT S BISHT](https://github.com/prashant2007-wq)
 
 - [Utkarsh Kumar](https://github.com/UtkarshCodecom)
+- [Affaan](https://github.com/iaffaan)
