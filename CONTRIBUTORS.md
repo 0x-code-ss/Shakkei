@@ -39,3 +39,5 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Jatin](https://github.com/thenix09)
 
 - [Abhishek Tripathi](https://github.com/astinel-prime)
+
+- [Sanjai Gopal](https://github.com/Sanjai-Gopal)
