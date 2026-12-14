@@ -94,7 +94,7 @@ public sealed class MinimalistHudToggle : MonoBehaviour
     if (IsPaused()) return true;
 
     // Check whether player input is blocked by the game.
-    var player = UnityEngine.Object.FindObjectOfType<FirstPersonController>();
+    var player = FindFirstObjectByType<FirstPersonController>();
     if (player != null && player.IsInputBlocked)
         return true;
 
@@ -151,7 +151,8 @@ public sealed class MinimalistHudToggle : MonoBehaviour
 
         var text = label.GetComponent<Text>();
         text.text = "HUD Hidden — Press H to restore";
-        text.font = Font.CreateDynamicFontFromOSFont("Arial", 28);
+        text.font = Font.CreateDynamicFontFromOSFont("Arial", 28)
+            ?? Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         text.fontSize = 28;
         text.alignment = TextAnchor.MiddleCenter;
         text.color = new Color(1f, 0.96f, 0.88f, 0.85f);
