@@ -56,3 +56,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 
 - [Utkarsh Kumar](https://github.com/UtkarshCodecom)
 - [Affaan](https://github.com/iaffaan)
+- [Lalit Kumar Singh](https://github.com/lalit71718-bit)
