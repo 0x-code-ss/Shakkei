@@ -30,5 +30,10 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 
 - [Mahak Garg](https://github.com/mahak01garg)
 
+- [Vadithya Prashanth](https://github.com/vadithyaprashanth)
+
 - [Nitish Prabagaran](https://github.com/NITISH-027)
+
 - [Jatin](https://github.com/thenix09)
+
+- [Abhishek Tripathi](https://github.com/astinel-prime)
