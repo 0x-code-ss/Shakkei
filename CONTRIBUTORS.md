@@ -1,1 +1,35 @@
- # Contributors\n\n\nThanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.\n\n<!-- Add your entry below when working on the contributor onboarding issue: -->\n<!-- - [Your Name](https://github.com/your-username) -->\n- [Nitish Gautam](https://github.com/nitishgautam48)\n\n- [Saloni Lad](https://github.com/saloniilad)\n\n- [Shashwat Kushwaha](https://github.com/SHASHWAT2208)\n\n- [Aditya Raj](https://github.com/NotAditya01)\n\n- [Pravin](https://github.com/PRAVIN-952006)\n\n- [Vansh Dokania](https://github.com/Vansh864)\n\n- [Aman Kumar](https://github.com/aman13-oss)\n\n- [Adhyayn Ghosh](https://github.com/adhyayanghosh1234-art)\n\n- [Tejasv](https://github.com/tejasv01)\n\n- [Nikhil Gavel](https://github.com/Headhunte-121)\n\n- [Saurav Kumar Singh](https://github.com/sauravkrsingh19)\n\n- [Sameer Gera](https://github.com/sameergera-pro)\n\n- [Mahak Garg](https://github.com/mahak01garg)\n\n- [Nitish Prabagaran](https://github.com/NITISH-027)\n- [Manish Kumar Acharya](https://github.com/manishoutr)
+# Contributors
+
+Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
+
+<!-- Add your entry below when working on the contributor onboarding issue: -->
+<!-- - [Your Name](https://github.com/your-username) -->
+- [Nitish Gautam](https://github.com/nitishgautam48)
+
+- [Saloni Lad](https://github.com/saloniilad)
+
+- [Shashwat Kushwaha](https://github.com/SHASHWAT2208)
+
+- [Aditya Raj](https://github.com/NotAditya01)
+
+- [Pravin](https://github.com/PRAVIN-952006)
+
+- [Vansh Dokania](https://github.com/Vansh864)
+
+- [Aman Kumar](https://github.com/aman13-oss)
+
+- [Adhyayn Ghosh](https://github.com/adhyayanghosh1234-art)
+
+- [Tejasv](https://github.com/tejasv01)
+
+- [Nikhil Gavel](https://github.com/Headhunte-121)
+
+- [Saurav Kumar Singh](https://github.com/sauravkrsingh19)
+
+- [Sameer Gera](https://github.com/sameergera-pro)
+
+- [Mahak Garg](https://github.com/mahak01garg)
+
+- [Nitish Prabagaran](https://github.com/NITISH-027)
+
+- [Manish Kumar Acharya](https://github.com/manishoutr)
