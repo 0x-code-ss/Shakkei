@@ -33,3 +33,5 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Vadithya Prashanth](https://github.com/vadithyaprashanth)
 
 - [Nitish Prabagaran](https://github.com/NITISH-027)
+
+- [Abhishek Tripathi](https://github.com/astinel-prime)
