@@ -58,3 +58,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Affaan](https://github.com/iaffaan)
 - [Lalit Kumar Singh](https://github.com/lalit71718-bit)
 - [Dishan Mohil](https://github.com/DishanMohil)
+- [Lakshmi Pranay Tej Ravulakol](https://github.com/Pranay207)
