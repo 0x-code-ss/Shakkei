@@ -77,7 +77,7 @@ public sealed class DynamicCrosshairFeedback : MonoBehaviour
         if (shakeTime <= 0f) return;
         shakeTime = Mathf.Max(0f, shakeTime - Time.deltaTime);
         float remaining = shakeTime / ShakeDuration;
-        float offset = 7f * remaining * Mathf.Sin(remaining * 6f * Mathf.PI);
+        float offset = 7f * remaining * Mathf.Sin(remaining * 4f * Mathf.PI);
         rect.anchoredPosition = center + Vector2.right * offset;
     }
 }
