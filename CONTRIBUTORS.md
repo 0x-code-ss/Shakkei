@@ -60,3 +60,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Dishan Mohil](https://github.com/DishanMohil)
 - [Lakshita Kumari](https://github.com/kumarilakshita)
 - [Lakshmi Pranay Tej Ravulakol](https://github.com/Pranay207)
+- [Pranshu Sethi](https://github.com/iampranshusethi)
