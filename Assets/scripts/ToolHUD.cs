@@ -18,8 +18,8 @@ public class ToolHUD : MonoBehaviour
 
     private void Awake()
     {
-        if (holder == null) holder = FindFirstObjectByType<PlayerToolHolder>();
-        if (waterTank == null) waterTank = FindFirstObjectByType<WateringCanTank>();
+        if (holder == null) holder = FindAnyObjectByType<PlayerToolHolder>();
+        if (waterTank == null) waterTank = FindAnyObjectByType<WateringCanTank>();
     }
 
     private void OnEnable()

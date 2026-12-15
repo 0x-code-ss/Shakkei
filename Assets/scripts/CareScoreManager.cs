@@ -19,7 +19,7 @@ public class CareScoreManager : MonoBehaviour
 
     private void Start()
     {
-        MonoBehaviour[] all = FindObjectsByType<MonoBehaviour>(FindObjectsSortMode.None);
+        MonoBehaviour[] all = FindObjectsByType<MonoBehaviour>();
         foreach (MonoBehaviour mb in all)
         {
             if (mb is IGardenTask task) RegisterTask(task, recalculateNow: false);
@@ -70,13 +70,13 @@ public class CareScoreManager : MonoBehaviour
     [ContextMenu("Debug: Complete All Tasks")]
     private void DebugCompleteAllTasks()
     {
-        foreach (FallenLeaves pile in FindObjectsByType<FallenLeaves>(FindObjectsSortMode.None))
+        foreach (FallenLeaves pile in FindObjectsByType<FallenLeaves>())
             pile.SetSwept(true, notify: false);
-        foreach (LanternTask lantern in FindObjectsByType<LanternTask>(FindObjectsSortMode.None))
+        foreach (LanternTask lantern in FindObjectsByType<LanternTask>())
             lantern.SetLit(true, notify: false);
-        foreach (Plant plant in FindObjectsByType<Plant>(FindObjectsSortMode.None))
+        foreach (Plant plant in FindObjectsByType<Plant>())
             plant.SetStateFromSave(PlantState.Healthy, 3, false, notify: false);
-        foreach (WeedConnector weed in FindObjectsByType<WeedConnector>(FindObjectsSortMode.None))
+        foreach (WeedConnector weed in FindObjectsByType<WeedConnector>())
             weed.SetCut(true, notify: false);
 
         ForceRecalculate();
@@ -112,14 +112,14 @@ public class CareScoreManager : MonoBehaviour
         if (IsZoneComplete && !announcedComplete)
         {
             announcedComplete = true;
-            foreach (Plant p in FindObjectsByType<Plant>(FindObjectsSortMode.None))
+            foreach (Plant p in FindObjectsByType<Plant>())
                 p.SetNeglectPaused(true);
             OnZoneComplete?.Invoke();
         }
         else if (!IsZoneComplete && announcedComplete)
         {
             announcedComplete = false;
-            foreach (Plant p in FindObjectsByType<Plant>(FindObjectsSortMode.None))
+            foreach (Plant p in FindObjectsByType<Plant>())
                 p.SetNeglectPaused(false);
         }
     }

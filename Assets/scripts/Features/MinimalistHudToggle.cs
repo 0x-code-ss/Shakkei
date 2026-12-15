@@ -94,7 +94,7 @@ public sealed class MinimalistHudToggle : MonoBehaviour
     if (IsPaused()) return true;
 
     // Check whether player input is blocked by the game.
-    var player = FindFirstObjectByType<FirstPersonController>();
+    var player = FindAnyObjectByType<FirstPersonController>();
     if (player != null && player.IsInputBlocked)
         return true;
 
