@@ -63,3 +63,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Pranshu Sethi](https://github.com/iampranshusethi)
 
 - [Yug Patni](https://github.com/yugpatni2612-bit)
+- - [Hritika Singh](https://github.com/hritikaaaaa)
