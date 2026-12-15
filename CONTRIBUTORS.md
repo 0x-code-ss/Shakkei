@@ -61,3 +61,5 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Lakshita Kumari](https://github.com/kumarilakshita)
 - [Lakshmi Pranay Tej Ravulakol](https://github.com/Pranay207)
 - [Pranshu Sethi](https://github.com/iampranshusethi)
+
+- [Yug Patni](https://github.com/yugpatni2612-bit)
