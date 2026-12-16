@@ -72,3 +72,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Tejinderpal Singh](https://github.com/Tejinder105)
 
 - [Subham Kumar](https://github.com/Subham-531)
+- [Parv Arhatia](https://github.com/parvarh26)
