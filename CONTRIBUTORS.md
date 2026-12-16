@@ -70,6 +70,7 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Anugrah sharma](https://github.com/Anugrahsharma72)
 - [Shlok Sangwan](https://github.com/shloksangwan)
 - [Tejinderpal Singh](https://github.com/Tejinder105)
+- [Himanshi Yadav](https://github.com/yhimanshi)
 
 - [Subham Kumar](https://github.com/Subham-531)
 - [Parv Arhatia](https://github.com/parvarh26)
