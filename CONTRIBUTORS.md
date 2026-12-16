@@ -67,3 +67,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 
 - [Ankit Bhadra](https://github.com/epsilon-rbtcs)
 - [Shlok Sangwan](https://github.com/shloksangwan)
+- [Tejinderpal Singh](https://github.com/Tejinder105)
