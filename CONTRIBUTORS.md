@@ -73,3 +73,5 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 
 - [Subham Kumar](https://github.com/Subham-531)
 - [Parv Arhatia](https://github.com/parvarh26)
+
+- [Mann Kumar Gupta](https://github.com/mann126)
