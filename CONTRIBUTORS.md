@@ -75,3 +75,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Parv Arhatia](https://github.com/parvarh26)
 
 - [Mann Kumar Gupta](https://github.com/mann126)
+- [Yug Singh](https://github.com/yugkartik007)
