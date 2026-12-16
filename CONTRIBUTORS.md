@@ -66,3 +66,5 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Hritika Singh](https://github.com/hritikaaaaa)
 
 - [Ankit Bhadra](https://github.com/epsilon-rbtcs)
+
+- [Anugrah sharma](https://github.com/Anugrahsharma72)
