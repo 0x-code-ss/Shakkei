@@ -78,3 +78,5 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Mann Kumar Gupta](https://github.com/mann126)
 - [Yug Singh](https://github.com/yugkartik007)
 - [Kushagra Raghuvanshi](https://github.com/Taskmaster-afk)
+
+- [Aarav Shah](https://github.com/Aarav471471)
